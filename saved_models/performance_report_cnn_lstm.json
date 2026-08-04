@@ -1,0 +1,23 @@
+{
+    "enhanced_mape": 2.170345720274597,
+    "all_metrics": {
+        "MSE": 1786.4386736481013,
+        "MAE": 28.61050733283754,
+        "RMSE": 42.2662829409933,
+        "MAPE": 2.170345720274597,
+        "R2": 0.9751899002129124,
+        "MdAE": 21.49055814743042,
+        "Max_Error": 676.663899064064
+    },
+    "model_config": {
+        "architecture": "CNN-LSTM",
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "cnn_filters": 64,
+        "kernel_size": 3,
+        "pool_size": 2
+    }
+}

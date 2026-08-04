@@ -1,0 +1,33 @@
+# --- Guard rail: keep real operational data out of this repository ---------
+# The workbooks/series this app reads are meant to be the SYNTHETIC ones
+# produced by generate_demo_data.py. If you ever drop a real export in here,
+# rename it to match one of these patterns so git cannot pick it up.
+*_real.xlsx
+*_original.xlsx
+*_private.*
+*_PRIVATE.*
+data_private/
+raw_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Scratch
+temp_weights.pth
+
+# Excel lock/owner files (contain the local Windows username)
+~$*

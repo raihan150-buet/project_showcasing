@@ -1,0 +1,31 @@
+{
+    "input_size": 21,
+    "hidden_size": 64,
+    "num_layers": 3,
+    "sequence_length": 168,
+    "all_features": [
+        "hour_sin",
+        "hour_cos",
+        "month_sin",
+        "month_cos",
+        "day_of_week",
+        "holiday",
+        "heat_index_sq",
+        "short_lag1",
+        "short_lag2",
+        "short_lag3",
+        "short_lag4",
+        "short_lag5",
+        "daily_lag23",
+        "daily_lag24",
+        "daily_lag25",
+        "weekly_lag167",
+        "weekly_lag168",
+        "weekly_lag169",
+        "roll_mean_3",
+        "roll_mean_6",
+        "demand"
+    ],
+    "target_column": "demand",
+    "dropout": 0.3
+}
